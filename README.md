@@ -15,7 +15,6 @@ Le projet combine deux briques :
 ---
 
 ## Fonctionnalités
-
 - **Mains nues ou manettes** : saisir et lancer un objet, le redimensionner, se déplacer (téléportation, escalade ou déplacement continu).
 - **Menu au poignet** : on range un objet dans une bulle, puis on le duplique, le supprime ou le récupère d'un simple contact entre les doigts.
 - **Jeu de base** (salle « céramique ») : cinq épreuves à réussir pour ouvrir la porte. Il faut remplir un bac de 4 fraises, agrandir puis accrocher un tableau, mettre la plante dans son pot, faire disparaître la statue et trouver la clé. La porte ouverte, la pièce brûle jusqu'à ses Gaussiennes et la salle suivante se reconstruit autour du joueur.
