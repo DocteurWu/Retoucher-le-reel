@@ -12,6 +12,8 @@ Le projet combine deux briques :
 
 [Vidéo de présentation.mp4](Vid%C3%A9o%20de%20pr%C3%A9sentation.mp4) — démonstration complète de l'application VR (fichier à la racine du dépôt, versionné via Git LFS).
 
+Également disponible sur YouTube : https://youtu.be/FkvWggESrgg
+
 ---
 
 ## Fonctionnalités
