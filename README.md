@@ -8,6 +8,12 @@ Le projet combine deux briques :
 
 ---
 
+## Vidéo de présentation
+
+[Vidéo de présentation.mp4](Vid%C3%A9o%20de%20pr%C3%A9sentation.mp4) — démonstration complète de l'application VR (fichier à la racine du dépôt, versionné via Git LFS).
+
+---
+
 ## Fonctionnalités
 
 - **Mains nues ou manettes** : saisir et lancer un objet, le redimensionner, se déplacer (téléportation, escalade ou déplacement continu).
